@@ -9,7 +9,10 @@
 <body>
 
 <h1>就職診断結果</h1>
-<h2>
+<h2>あなたの適正企業は<h2>
+<p>説明</p>
+
+<a href="StartServlet" class="btn">もう一回</a>
 
 
 
