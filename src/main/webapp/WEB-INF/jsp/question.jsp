@@ -8,18 +8,18 @@
 </head>
 <body>
 
-	<div class="qustion"</div>
+	<div class="qustions"><%= request.getAttribute("question") %></div>
 
 
 	<form action="quiz" method="post">
 		<button type="submit" name="choice" value="1" class="choice-btn">1.
-			<%= request.getAttribute("c1") %></button>
+			<%= request.getAttribute("choice1") %></button>
 		<button type="submit" name="choice" value="2" class="choice-btn">2.
-			<%= request.getAttribute("c2") %></button>
+			<%= request.getAttribute("choice2") %></button>
 		<button type="submit" name="choice" value="3" class="choice-btn">3.
-			<%= request.getAttribute("c3") %></button>
+			<%= request.getAttribute("choice3") %></button>
 		<button type="submit" name="choice" value="4" class="choice-btn">4.
-			<%= request.getAttribute("c4") %></button>
+			<%= request.getAttribute("choice4") %></button>
 
 	</form>
 
