@@ -7,97 +7,98 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>就職適性診断 | 人生ガチャ運営委員会</title>
 <style>
-  /* 全体の背景と中央寄せ設定 */
-  body {
-    margin: 0;
-    padding: 0;
-    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #333;
-  }
+/* 全体の背景と中央寄せ設定 */
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN",
+		"Hiragino Sans", Meiryo, sans-serif;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: #333;
+}
 
-  /* 白いカード枠 */
-  .container {
-    background-color: #ffffff;
-    width: 90%;
-    max-width: 480px;
-    padding: 40px 30px 50px;
-    border-radius: 24px;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
-    text-align: center;
-    box-sizing: border-box;
-  }
+/* 白いカード枠 */
+.container {
+	background-color: #ffffff;
+	width: 90%;
+	max-width: 480px;
+	padding: 40px 30px 50px;
+	border-radius: 24px;
+	box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+	text-align: center;
+	box-sizing: border-box;
+}
 
-  /* 弁護士バッジ風エンブレムの配置 */
-  .emblem-wrapper {
-    margin: 0 auto 10px;
-    width: 84px;
-    height: 84px;
-    filter: drop-shadow(0 4px 8px rgba(184, 134, 11, 0.35));
-    transition: transform 0.3s ease;
-  }
+/* 弁護士バッジ風エンブレムの配置 */
+.emblem-wrapper {
+	margin: 0 auto 10px;
+	width: 84px;
+	height: 84px;
+	filter: drop-shadow(0 4px 8px rgba(184, 134, 11, 0.35));
+	transition: transform 0.3s ease;
+}
 
-  .emblem-wrapper:hover {
-    transform: rotate(15deg) scale(1.05);
-  }
+.emblem-wrapper:hover {
+	transform: rotate(15deg) scale(1.05);
+}
 
-  /* 運営委員会のテキスト（権威ある雰囲気に調整） */
-  .committee {
-    display: inline-block;
-    color: #9c7212;
-    font-size: 0.9rem;
-    font-weight: bold;
-    letter-spacing: 0.12em;
-    margin-bottom: 12px;
-    border-bottom: 1px solid #e2c065;
-    padding-bottom: 4px;
-  }
+/* 運営委員会のテキスト（権威ある雰囲気に調整） */
+.committee {
+	display: inline-block;
+	color: #9c7212;
+	font-size: 0.9rem;
+	font-weight: bold;
+	letter-spacing: 0.12em;
+	margin-bottom: 12px;
+	border-bottom: 1px solid #e2c065;
+	padding-bottom: 4px;
+}
 
-  /* メインタイトル */
-  h1 {
-    font-size: 2.1rem;
-    margin: 0 0 16px 0;
-    color: #2d3748;
-    letter-spacing: 0.05em;
-  }
+/* メインタイトル */
+h1 {
+	font-size: 2.1rem;
+	margin: 0 0 16px 0;
+	color: #2d3748;
+	letter-spacing: 0.05em;
+}
 
-  /* サブ説明文 */
-  .description {
-    font-size: 0.95rem;
-    color: #718096;
-    line-height: 1.6;
-    margin-bottom: 36px;
-  }
+/* サブ説明文 */
+.description {
+	font-size: 0.95rem;
+	color: #718096;
+	line-height: 1.6;
+	margin-bottom: 36px;
+}
 
-  /* スタートボタン */
-  .btn {
-    display: inline-block;
-    width: 80%;
-    max-width: 260px;
-    padding: 16px 0;
-    background: linear-gradient(90deg, #ff758c 0%, #ff7eb3 100%);
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 1.15rem;
-    font-weight: bold;
-    border-radius: 50px;
-    box-shadow: 0 8px 20px rgba(255, 117, 140, 0.4);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    letter-spacing: 0.1em;
-  }
+/* スタートボタン */
+.btn {
+	display: inline-block;
+	width: 80%;
+	max-width: 260px;
+	padding: 16px 0;
+	background: linear-gradient(90deg, #ff758c 0%, #ff7eb3 100%);
+	color: #ffffff;
+	text-decoration: none;
+	font-size: 1.15rem;
+	font-weight: bold;
+	border-radius: 50px;
+	box-shadow: 0 8px 20px rgba(255, 117, 140, 0.4);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+	letter-spacing: 0.1em;
+}
 
-  .btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 12px 25px rgba(255, 117, 140, 0.6);
-  }
+.btn:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 12px 25px rgba(255, 117, 140, 0.6);
+}
 
-  .btn:active {
-    transform: translateY(1px);
-  }
+.btn:active {
+	transform: translateY(1px);
+}
 </style>
 </head>
 <body>
